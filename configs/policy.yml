@@ -1,0 +1,5 @@
+schema_version: "1.0"
+fail_closed: true
+allow_silent_downgrade: false
+allow_experimental_by_default: false
+ai_advisory_only: true

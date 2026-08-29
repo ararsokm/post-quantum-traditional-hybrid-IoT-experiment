@@ -1,0 +1,9 @@
+dependency=Zephyr
+repository=https://github.com/zephyrproject-rtos/zephyr
+commit=b54e0ba58fde513965d077f99c9f22125fe19d68
+describe=v4.4.0-5153-gb54e0ba58fd
+worktree_status=CLEAN
+west_version=West version: v1.5.0
+validation_board=native_sim/native/64
+validation_sdk=Zephyr SDK 1.0.1
+validation_scope=functional build and runtime validation

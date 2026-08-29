@@ -1,0 +1,5 @@
+source_repository=/home/pqc/iot-pqth-bm2
+source_commit=d7e95781ff2df618c361124558bd4c26751baf70
+source_branch=experiment/lightweight-caskdf-v0
+created_utc=2026-08-29T14:13:08Z
+source_worktree_clean=no

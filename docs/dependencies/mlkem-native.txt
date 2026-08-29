@@ -1,0 +1,13 @@
+dependency=mlkem-native
+source_path_used_for_validation=/home/pqc/iot-pqth-bm/external/mlkem-native
+verification_utc=2026-08-29T15:29:15Z
+hash_verification_status=PASS
+c09e20cd67f4d95ffab70da39d054c569b82572cc0e7d7784437d83420ed77a6  mlkem/mlkem_native.c
+df582b5462c592df89f0f8764af073acaa968086dc61e6c2d5cd6b12ac43c1b1  mlkem/mlkem_native.h
+2e3c065128d7cc3fc33f33e70fcf26f85ebbbcba74dc14fd8b1564c157fdf52c  mlkem/mlkem_native_asm.S
+a1da5666025805b84c6a37f316a2e3d4659ad68e32b25d3f802699313f0b8776  mlkem/mlkem_native_config.h
+
+repository=https://github.com/pq-code-package/mlkem-native.git
+commit=d9613cf60de3132d32475c102d8c2781d84feb34
+worktree_status=CLEAN
+path_note=The absolute source path records the validation environment only. Reviewers may place this dependency elsewhere and pass MLKEM_SOURCE to CMake.

@@ -1,0 +1,14 @@
+mainmenu "PQTH controlled hybrid measurement"
+source "Kconfig.zephyr"
+choice PQTH_MEASURE_HYBRID
+  prompt "Hybrid configuration"
+  default PQTH_MEASURE_SUITE_4097
+config PQTH_MEASURE_SUITE_4097
+  bool "P-256 + ML-KEM-512 + CatKDF"
+config PQTH_MEASURE_SUITE_4098
+  bool "P-256 + ML-KEM-512 + CasKDF"
+config PQTH_MEASURE_SUITE_4353
+  bool "X25519 + ML-KEM-512 + CatKDF"
+config PQTH_MEASURE_SUITE_4354
+  bool "X25519 + ML-KEM-512 + CasKDF"
+endchoice

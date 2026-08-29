@@ -1,0 +1,47 @@
+schema_version: "1.0"
+dependencies:
+  - name: zephyr
+    purpose: "platform"
+    commit: b54e0ba58fde513965d077f99c9f22125fe19d68
+    upstream: "https://github.com/zephyrproject-rtos/zephyr"
+    target_role: true
+    host_oracle_role: false
+    modifications: "unassessed"
+    patch_hash: null
+    license: "to verify from pinned revision"
+  - name: mbedtls
+    purpose: "PSA provider dependency"
+    commit: 554163f6f7b2ec71fed9b423e81f2217a8615d29
+    upstream: "unavailable"
+    target_role: true
+    host_oracle_role: false
+    modifications: "unassessed"
+    patch_hash: null
+    license: "to verify from pinned revision"
+  - name: tf-psa-crypto
+    purpose: "PSA provider dependency"
+    commit: 2d881593696aec687ca2246c53de207c2b9bf782
+    upstream: "unavailable"
+    target_role: true
+    host_oracle_role: false
+    modifications: "unassessed"
+    patch_hash: null
+    license: "to verify from pinned revision"
+  - name: mlkem-native
+    purpose: "preferred embedded ML-KEM provider"
+    commit: d9613cf60de3132d32475c102d8c2781d84feb34
+    upstream: "https://github.com/pq-code-package/mlkem-native.git"
+    target_role: true
+    host_oracle_role: false
+    modifications: "unassessed"
+    patch_hash: null
+    license: "to verify from pinned revision"
+  - name: liboqs
+    purpose: "host oracle only if independently required"
+    commit: 11681baa709bffc2cc23e37c0d3dff26a32dccad
+    upstream: "https://github.com/open-quantum-safe/liboqs.git"
+    target_role: false
+    host_oracle_role: true
+    modifications: "unassessed"
+    patch_hash: null
+    license: "to verify from pinned revision"

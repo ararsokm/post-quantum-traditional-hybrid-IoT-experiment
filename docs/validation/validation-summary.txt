@@ -1,0 +1,42 @@
+validation_utc=2026-08-29T16:24:35Z
+validation_target=native_sim/native/64
+
+host_configuration=PASS
+host_build=PASS
+host_tests=PASS
+host_tests_passed=5
+host_tests_total=5
+
+zephyr_build_status=PASS
+zephyr_builds_passed=10
+zephyr_builds_total=10
+
+zephyr_runtime_status=PASS
+zephyr_runtime_passed=10
+zephyr_runtime_total=10
+
+experiment_01_p256=PASS
+experiment_02_x25519=PASS
+experiment_03_mlkem512=PASS
+experiment_04_p256_mlkem512_catkdf=PASS
+experiment_05_p256_mlkem512_caskdf=PASS
+experiment_06_x25519_mlkem512_catkdf=PASS
+experiment_07_x25519_mlkem512_caskdf=PASS
+experiment_08_rsa2048_oaep_sha256=PASS
+experiment_09_rsa_mlkem512_catkdf=PASS
+experiment_10_rsa_mlkem512_caskdf=PASS
+
+experiment_08_rebuild_after_config_edit=PASS
+experiment_08_effective_psa_config=PASS
+experiment_08_process_status=124
+experiment_08_completion_marker=PQTH_PASS+PQTH_END
+experiment_08_runtime_interpretation=PASS_AFTER_COMPLETION
+
+zephyr_commit=b54e0ba58fde513965d077f99c9f22125fe19d68
+zephyr_describe=v4.4.0-5153-gb54e0ba58fd
+west_version=West version: v1.5.0
+mlkem_native_commit=d9613cf60de3132d32475c102d8c2781d84feb34
+
+runtime_completion_policy=An experiment passes when its application-specific completion marker is present. Native simulation may remain active after application completion and may therefore be stopped by an external timeout.
+native_sim_scope=functional and reproducibility validation
+native_sim_entropy_scope=not a production entropy-quality validation

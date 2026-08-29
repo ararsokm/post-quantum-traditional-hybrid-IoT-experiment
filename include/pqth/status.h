@@ -1,0 +1,17 @@
+/* SPDX-License-Identifier: Apache-2.0 */
+#ifndef PQTH_STATUS_H
+#define PQTH_STATUS_H
+
+typedef enum {
+    PQTH_STATUS_PASS = 0,
+    PQTH_STATUS_FAIL = 1,
+    PQTH_STATUS_BLOCKED = 2,
+    PQTH_STATUS_NOT_RUN = 3,
+    PQTH_STATUS_INCONCLUSIVE = 4,
+    PQTH_STATUS_INVALID_ARGUMENT = 5,
+    PQTH_STATUS_BUFFER_TOO_SMALL = 6,
+    PQTH_STATUS_PROVIDER_ERROR = 7,
+    PQTH_STATUS_UNSUPPORTED = 8
+} pqth_status;
+
+#endif

@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: Apache-2.0
+menu "PQTH research configuration"
+config PQTH_EXPERIMENTAL_SUITES
+    bool "Permit explicitly selected experimental suites"
+    default n
+    help
+      This never enables an experimental suite implicitly.
+endmenu

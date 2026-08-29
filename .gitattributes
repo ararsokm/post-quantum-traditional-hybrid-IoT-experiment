@@ -1,0 +1,2 @@
+manuscript/validation/*.csv text eol=lf
+manuscript/references/*.csv text eol=lf

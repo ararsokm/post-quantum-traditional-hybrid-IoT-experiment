@@ -1,0 +1,18 @@
+mainmenu "PQTH official algorithm measurement"
+
+source "Kconfig.zephyr"
+
+choice PQTH_MEASURE_ALGORITHM
+    prompt "Official algorithm to measure"
+    default PQTH_MEASURE_P256
+
+config PQTH_MEASURE_P256
+    bool "P-256"
+
+config PQTH_MEASURE_X25519
+    bool "X25519"
+
+config PQTH_MEASURE_MLKEM512
+    bool "ML-KEM-512"
+
+endchoice
