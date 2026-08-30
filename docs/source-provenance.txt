@@ -3,3 +3,6 @@ source_commit=d7e95781ff2df618c361124558bd4c26751baf70
 source_branch=experiment/lightweight-caskdf-v0
 created_utc=2026-08-29T14:13:08Z
 source_worktree_clean=no
+clean_repository_commit=f7f3fa540663a02f6e4670cf6ec3388ad8a281ba
+validated_baseline_tag=v0.1.0-validated-baseline
+curation_notes=The original source repository is migration provenance only and is not a runtime dependency. The clean repository (commit f7f3fa540663a02f6e4670cf6ec3388ad8a281ba) was curated from the original source, validated on native_sim/native/64, and preserved by v0.1.0-validated-baseline tag. This is not a pure clean checkout from the original source; it represents a curated and validated snapshot.

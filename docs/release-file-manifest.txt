@@ -1,6 +1,5 @@
 .gitattributes
 .gitignore
-.python-version
 CHANGELOG.md
 CITATION.cff
 CMakeLists.txt
@@ -64,7 +63,6 @@ include/pqth/suite.h
 include/pqth/suite_combiner.h
 include/pqth/types.h
 include/pqth/zeroization.h
-pyproject.toml
 src/combiners/caskdf.c
 src/combiners/catkdf.c
 src/core/algorithm_registry.c
@@ -133,5 +131,4 @@ tests/zephyr/rsa_oaep_measurement/src/rsa2048_private_der.inc
 third_party/README.md
 third_party/manifest.yml
 third_party/patches/README.md
-uv.lock
 west.yml
