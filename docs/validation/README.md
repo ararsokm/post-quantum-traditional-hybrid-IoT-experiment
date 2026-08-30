@@ -14,6 +14,8 @@ tests passed:
 4. Classical operations
 5. Suite combiner
 
+The host suite combiner test uses OpenSSL (libcrypto) through EVP for cryptographic operations.
+
 ## Zephyr validation target
 
 All ten experiments were built and executed using:
@@ -25,19 +27,42 @@ not a production entropy-quality or hardware-performance validation target.
 
 ## Runtime completion criteria
 
-The applications use explicit completion markers:
+The applications use explicit completion markers to signal successful measurement:
 
-- Experiments 1 through 3: `STAGE5NIB_OVERALL=PASS`
-- Experiments 4 through 7: `HYBRID_OVERALL=PASS`
-- Experiments 8 through 10: both `PQTH_PASS` and `PQTH_END`
+- **Experiments 1 through 3:** `STAGE5NIB_OVERALL=PASS`
+- **Experiments 4 through 7:** `HYBRID_OVERALL=PASS`
+- **Experiments 8 through 10:** both `PQTH_PASS` and `PQTH_END`
 
-A runtime is classified as passing when its required completion marker appears
+A runtime is classified as passing when all its required completion markers appear
 in the captured output.
 
+## Timeout behavior
+
 A native simulation process may remain active after the application has emitted
-its completion marker. An external timeout may therefore return status 124 even
-though the experiment completed successfully. In such a case, the completion
-marker is the authoritative functional result.
+its completion markers. An external timeout mechanism may therefore return status
+code 124 even though the experiment completed successfully. In such a case:
+
+- The completion markers are the authoritative functional result.
+- The timeout is classified as `PASS_AFTER_COMPLETION`.
+- The timeout does not invalidate the experiment result.
+
+## Native simulation scope
+
+Native simulation validates:
+
+- Functional correctness of algorithms and operations
+- Configuration consistency and build consistency
+- Workflow completion and measurement collection
+- Object sizes and data structure layout
+- Secure zeroization and cleanup behavior
+
+**Not validated by native simulation:**
+
+- Physical hardware performance characteristics
+- `MODEL_ZERO` timing values are simulation artifacts, not physical measurements
+- Entropy quality or cryptographic randomness
+- Real-time scheduling or latency characteristics
+- Power consumption or side-channel resistance
 
 ## Effective configurations
 

@@ -1,47 +1,77 @@
 schema_version: "1.0"
 dependencies:
-  - name: zephyr
-    purpose: "platform"
+  - name: Zephyr
+    purpose: "RTOS platform and SDK for embedded targets"
     commit: b54e0ba58fde513965d077f99c9f22125fe19d68
+    describe: "v4.4.0-5153-gb54e0ba58fd"
     upstream: "https://github.com/zephyrproject-rtos/zephyr"
     target_role: true
     host_oracle_role: false
-    modifications: "unassessed"
+modifications: "unassessed"
     patch_hash: null
-    license: "to verify from pinned revision"
-  - name: mbedtls
-    purpose: "PSA provider dependency"
+    license: "Apache 2.0 (to verify from pinned revision)"
+    notes: "West v1.5.0, Zephyr SDK 1.0.1 used for validation on native_sim/native/64"
+
+  - name: Mbed TLS
+    purpose: "PSA Crypto provider implementation for classical algorithms"
     commit: 554163f6f7b2ec71fed9b423e81f2217a8615d29
-    upstream: "unavailable"
+    upstream: "REVIEW_REQUIRED"
     target_role: true
     host_oracle_role: false
-    modifications: "unassessed"
+modifications: "unassessed"
     patch_hash: null
-    license: "to verify from pinned revision"
-  - name: tf-psa-crypto
-    purpose: "PSA provider dependency"
+    license: "REVIEW_REQUIRED"
+    notes: "Upstream repository information not available locally. Verify against Zephyr dependencies."
+
+  - name: TF-PSA-Crypto
+    purpose: "PSA Crypto provider implementation and interface layer"
     commit: 2d881593696aec687ca2246c53de207c2b9bf782
-    upstream: "unavailable"
+    upstream: "REVIEW_REQUIRED"
     target_role: true
     host_oracle_role: false
-    modifications: "unassessed"
+modifications: "unassessed"
     patch_hash: null
-    license: "to verify from pinned revision"
+    license: "REVIEW_REQUIRED"
+    notes: "Upstream repository information not available locally. Verify against Zephyr dependencies."
+
   - name: mlkem-native
-    purpose: "preferred embedded ML-KEM provider"
+    purpose: "Preferred embedded ML-KEM-512 provider for target platforms"
     commit: d9613cf60de3132d32475c102d8c2781d84feb34
     upstream: "https://github.com/pq-code-package/mlkem-native.git"
     target_role: true
     host_oracle_role: false
-    modifications: "unassessed"
+modifications: "unassessed"
     patch_hash: null
-    license: "to verify from pinned revision"
+    license: "Creative Commons Zero 1.0 Universal (CC0 1.0) (to verify from pinned revision)"
+    verified_source_hashes:
+      - file: "mlkem/mlkem_native.c"
+        sha256: "c09e20cd67f4d95ffab70da39d054c569b82572cc0e7d7784437d83420ed77a6"
+      - file: "mlkem/mlkem_native.h"
+        sha256: "df582b5462c592df89f0f8764af073acaa968086dc61e6c2d5cd6b12ac43c1b1"
+      - file: "mlkem/mlkem_native_asm.S"
+        sha256: "2e3c065128d7cc3fc33f33e70fcf26f85ebbbcba74dc14fd8b1564c157fdf52c"
+      - file: "mlkem/mlkem_native_config.h"
+        sha256: "a1da5666025805b84c6a37f316a2e3d4659ad68e32b25d3f802699313f0b8776"
+    notes: "Hash verification completed 2026-08-29T15:29:15Z. Validation path is environment evidence only."
+
+  - name: OpenSSL
+    purpose: "Host suite combiner test cryptographic operations via EVP interface"
+    commit: "REVIEW_REQUIRED"
+    upstream: "REVIEW_REQUIRED"
+    target_role: false
+    host_oracle_role: true
+modifications: "unassessed"
+    patch_hash: null
+    license: "REVIEW_REQUIRED"
+    notes: "Used by host CMake-based suite combiner test. Target applications do not link OpenSSL."
+
   - name: liboqs
-    purpose: "host oracle only if independently required"
+    purpose: "Recorded source-project dependency; active consumer not established in this release"
     commit: 11681baa709bffc2cc23e37c0d3dff26a32dccad
     upstream: "https://github.com/open-quantum-safe/liboqs.git"
     target_role: false
     host_oracle_role: true
-    modifications: "unassessed"
+modifications: "unassessed"
     patch_hash: null
     license: "to verify from pinned revision"
+    notes: "REVIEW_REQUIRED: no active repository consumer was established during the restructuring assessment."
