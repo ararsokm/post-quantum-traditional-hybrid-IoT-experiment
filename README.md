@@ -7,10 +7,9 @@ Clean research repository for traditional, post-quantum, and hybrid key-establis
 This validated baseline release contains:
 
 - **Ten logical benchmark experiments**
-- **Five physical Zephyr application roots** for embedded measurement
-- **Six registered hybrid suite configurations**
-- **Three standalone algorithm experiments**
-- **One RSA baseline experiment**
+- **Five configurable Zephyr application roots** for embedded measurement
+- **Four standalone/baseline experiments**
+- **Six hybrid experiments**
 
 ## Experiments
 
@@ -57,7 +56,7 @@ The repository contains a curated implementation of classical, post-quantum, and
 
 ## Validation and performance characteristics
 
-All ten experiments have been built and executed on the `native_sim/native/64` Zephyr target. Native simulation validates functional correctness, configuration consistency, and workflow completion but **does not provide** physical-hardware performance measurements or entropy-quality validation.
+All ten logical experiment configurations build successfully for the Nordic nRF52840 DK using the `nrf52840dk/nrf52840` Zephyr board target, which uses an Arm Cortex-M4F processor. The retained runtime-completion evidence was generated using `native_sim/native/64`. Physical nRF52840 execution, hardware timing, power consumption, runtime stack usage, side-channel behavior, and production entropy quality have not yet been validated.
 
 The four P-256/X25519 hybrid suites are **ETSI-PARTIAL** profiles. The RSA experiments are **PROJECT-PROFILE / EXPERIMENTAL / NOT AN ETSI-DEFINED CIPHERSUITE**.
 
